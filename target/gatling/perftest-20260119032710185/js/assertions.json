@@ -1,0 +1,10 @@
+{
+  "simulation": "performance.PerfTest",
+  "simulationId": "perftest-20260119032710185",
+  "start": 1768793230280,
+  "description": "",
+  "scenarios": ["create and delete article"],
+  "assertions": [
+
+  ]
+}

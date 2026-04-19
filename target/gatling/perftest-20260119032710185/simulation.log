@@ -1,0 +1,449 @@
+RUN	performance.PerfTest	perftest	1768793230185	 	3.9.5
+USER	create and delete article	START	1768793230280
+REQUEST		POST /api/users/login	1768793231478	1768793231740	OK	 
+REQUEST		Create Article	1768793231844	1768793232004	OK	 
+USER	create and delete article	END	1768793232008
+USER	create and delete article	START	1768793234247
+REQUEST		Create Article	1768793234279	1768793234446	OK	 
+USER	create and delete article	END	1768793234447
+USER	create and delete article	START	1768793235246
+REQUEST		Create Article	1768793235296	1768793235425	OK	 
+USER	create and delete article	END	1768793235429
+USER	create and delete article	START	1768793236247
+REQUEST		Create Article	1768793236296	1768793236444	OK	 
+USER	create and delete article	END	1768793236449
+USER	create and delete article	START	1768793237245
+USER	create and delete article	START	1768793237745
+REQUEST		Create Article	1768793237269	1768793237769	OK	 
+USER	create and delete article	END	1768793237770
+REQUEST		Create Article	1768793237779	1768793237922	OK	 
+USER	create and delete article	END	1768793237924
+USER	create and delete article	START	1768793238247
+REQUEST		Create Article	1768793238276	1768793238429	OK	 
+USER	create and delete article	END	1768793238429
+USER	create and delete article	START	1768793238746
+REQUEST		Create Article	1768793238765	1768793238895	OK	 
+USER	create and delete article	END	1768793238898
+USER	create and delete article	START	1768793239246
+REQUEST		Create Article	1768793239277	1768793239418	OK	 
+USER	create and delete article	END	1768793239423
+USER	create and delete article	START	1768793239745
+REQUEST		Create Article	1768793239772	1768793239914	OK	 
+USER	create and delete article	END	1768793239918
+USER	create and delete article	START	1768793240246
+REQUEST		Create Article	1768793240274	1768793240651	OK	 
+USER	create and delete article	END	1768793240651
+USER	create and delete article	START	1768793240746
+REQUEST		Create Article	1768793240779	1768793240923	OK	 
+USER	create and delete article	END	1768793240926
+USER	create and delete article	START	1768793241246
+REQUEST		Create Article	1768793241266	1768793241398	OK	 
+USER	create and delete article	END	1768793241400
+USER	create and delete article	START	1768793241746
+REQUEST		Create Article	1768793241764	1768793241883	OK	 
+USER	create and delete article	END	1768793241886
+USER	create and delete article	START	1768793242247
+REQUEST		Create Article	1768793242273	1768793242397	OK	 
+USER	create and delete article	END	1768793242401
+USER	create and delete article	START	1768793242753
+REQUEST		Create Article	1768793242775	1768793242914	OK	 
+USER	create and delete article	END	1768793242917
+USER	create and delete article	START	1768793243251
+REQUEST		Create Article	1768793243273	1768793243404	OK	 
+USER	create and delete article	END	1768793243405
+USER	create and delete article	START	1768793243747
+REQUEST		Create Article	1768793243763	1768793243908	OK	 
+USER	create and delete article	END	1768793243911
+USER	create and delete article	START	1768793244248
+REQUEST		Create Article	1768793244270	1768793244408	OK	 
+USER	create and delete article	END	1768793244411
+USER	create and delete article	START	1768793244746
+REQUEST		Create Article	1768793244766	1768793244918	OK	 
+USER	create and delete article	END	1768793244920
+USER	create and delete article	START	1768793245247
+REQUEST		Create Article	1768793245264	1768793245419	OK	 
+USER	create and delete article	END	1768793245420
+USER	create and delete article	START	1768793245745
+REQUEST		Create Article	1768793245764	1768793245895	OK	 
+USER	create and delete article	END	1768793245897
+USER	create and delete article	START	1768793246247
+REQUEST		Create Article	1768793246266	1768793246403	OK	 
+USER	create and delete article	END	1768793246405
+USER	create and delete article	START	1768793246746
+REQUEST		Create Article	1768793246761	1768793246904	OK	 
+USER	create and delete article	END	1768793246905
+USER	create and delete article	START	1768793247247
+REQUEST		Create Article	1768793247267	1768793247401	OK	 
+USER	create and delete article	END	1768793247404
+USER	create and delete article	START	1768793247745
+REQUEST		Create Article	1768793247767	1768793247907	OK	 
+USER	create and delete article	END	1768793247909
+USER	create and delete article	START	1768793248246
+REQUEST		Create Article	1768793248262	1768793248404	OK	 
+USER	create and delete article	END	1768793248405
+USER	create and delete article	START	1768793248746
+REQUEST		Create Article	1768793248759	1768793248901	OK	 
+USER	create and delete article	END	1768793248902
+USER	create and delete article	START	1768793249246
+REQUEST		Create Article	1768793249270	1768793249480	OK	 
+USER	create and delete article	END	1768793249482
+USER	create and delete article	START	1768793249579
+REQUEST		Create Article	1768793249595	1768793249749	OK	 
+USER	create and delete article	END	1768793249750
+USER	create and delete article	START	1768793249912
+REQUEST		Create Article	1768793249930	1768793250066	OK	 
+USER	create and delete article	END	1768793250068
+USER	create and delete article	START	1768793250246
+REQUEST		Create Article	1768793250263	1768793250400	OK	 
+USER	create and delete article	END	1768793250402
+USER	create and delete article	START	1768793250496
+REQUEST		Create Article	1768793250516	1768793250671	OK	 
+USER	create and delete article	END	1768793250672
+USER	create and delete article	START	1768793250746
+REQUEST		Create Article	1768793250760	1768793250882	OK	 
+USER	create and delete article	END	1768793250883
+USER	create and delete article	START	1768793250996
+REQUEST		Create Article	1768793251010	1768793251140	OK	 
+USER	create and delete article	END	1768793251141
+USER	create and delete article	START	1768793251247
+REQUEST		Create Article	1768793251263	1768793251393	OK	 
+USER	create and delete article	END	1768793251396
+USER	create and delete article	START	1768793251496
+REQUEST		Create Article	1768793251516	1768793251644	OK	 
+USER	create and delete article	END	1768793251646
+USER	create and delete article	START	1768793251746
+REQUEST		Create Article	1768793251760	1768793251904	OK	 
+USER	create and delete article	END	1768793251907
+USER	create and delete article	START	1768793251996
+REQUEST		Create Article	1768793252011	1768793252172	OK	 
+USER	create and delete article	END	1768793252173
+USER	create and delete article	START	1768793252246
+REQUEST		Create Article	1768793252257	1768793252392	OK	 
+USER	create and delete article	END	1768793252395
+USER	create and delete article	START	1768793252495
+REQUEST		Create Article	1768793252520	1768793252653	OK	 
+USER	create and delete article	END	1768793252656
+USER	create and delete article	START	1768793252746
+REQUEST		Create Article	1768793252764	1768793252899	OK	 
+USER	create and delete article	END	1768793252901
+USER	create and delete article	START	1768793252996
+REQUEST		Create Article	1768793253010	1768793253150	OK	 
+USER	create and delete article	END	1768793253150
+USER	create and delete article	START	1768793253246
+REQUEST		Create Article	1768793253259	1768793253409	OK	 
+USER	create and delete article	END	1768793253410
+USER	create and delete article	START	1768793253496
+REQUEST		Create Article	1768793253514	1768793253647	OK	 
+USER	create and delete article	END	1768793253648
+USER	create and delete article	START	1768793253746
+REQUEST		Create Article	1768793253759	1768793253908	OK	 
+USER	create and delete article	END	1768793253909
+USER	create and delete article	START	1768793253997
+REQUEST		Create Article	1768793254014	1768793254159	OK	 
+USER	create and delete article	END	1768793254159
+USER	create and delete article	START	1768793254246
+REQUEST		Create Article	1768793254259	1768793254404	OK	 
+USER	create and delete article	END	1768793254405
+USER	create and delete article	START	1768793254445
+REQUEST		Create Article	1768793254470	1768793254605	OK	 
+USER	create and delete article	END	1768793254605
+USER	create and delete article	START	1768793254646
+REQUEST		Create Article	1768793254662	1768793254796	OK	 
+USER	create and delete article	END	1768793254797
+USER	create and delete article	START	1768793254845
+REQUEST		Create Article	1768793254861	1768793254986	OK	 
+USER	create and delete article	END	1768793254987
+USER	create and delete article	START	1768793255045
+REQUEST		Create Article	1768793255061	1768793255188	OK	 
+USER	create and delete article	END	1768793255190
+USER	create and delete article	START	1768793255246
+REQUEST		Create Article	1768793255272	1768793255397	OK	 
+USER	create and delete article	END	1768793255401
+USER	create and delete article	START	1768793255413
+REQUEST		Create Article	1768793255428	1768793255545	OK	 
+USER	create and delete article	END	1768793255548
+USER	create and delete article	START	1768793255579
+REQUEST		Create Article	1768793255596	1768793255727	OK	 
+USER	create and delete article	END	1768793255729
+USER	create and delete article	START	1768793255747
+REQUEST		Create Article	1768793255764	1768793255884	OK	 
+USER	create and delete article	END	1768793255886
+USER	create and delete article	START	1768793255912
+REQUEST		Create Article	1768793255932	1768793256033	KO	conduitApp/performance/createArticle.feature:18 status 201
+USER	create and delete article	END	1768793256040
+USER	create and delete article	START	1768793256079
+USER	create and delete article	START	1768793256246
+REQUEST		Create Article	1768793256093	1768793256249	OK	 
+USER	create and delete article	END	1768793256251
+REQUEST		Create Article	1768793256261	1768793256402	OK	 
+USER	create and delete article	END	1768793256403
+USER	create and delete article	START	1768793256412
+USER	create and delete article	START	1768793256579
+REQUEST		Create Article	1768793256424	1768793256585	OK	 
+USER	create and delete article	END	1768793256586
+REQUEST		Create Article	1768793256603	1768793256738	OK	 
+USER	create and delete article	END	1768793256740
+USER	create and delete article	START	1768793256746
+REQUEST		Create Article	1768793256758	1768793256909	OK	 
+USER	create and delete article	END	1768793256911
+USER	create and delete article	START	1768793256912
+REQUEST		Create Article	1768793256926	1768793257069	OK	 
+USER	create and delete article	END	1768793257069
+USER	create and delete article	START	1768793257079
+USER	create and delete article	START	1768793257246
+REQUEST		Create Article	1768793257091	1768793257256	OK	 
+USER	create and delete article	END	1768793257256
+REQUEST		Create Article	1768793257272	1768793257408	OK	 
+USER	create and delete article	END	1768793257411
+USER	create and delete article	START	1768793257412
+REQUEST		Create Article	1768793257428	1768793257560	OK	 
+USER	create and delete article	END	1768793257560
+USER	create and delete article	START	1768793257578
+REQUEST		Create Article	1768793257597	1768793257726	OK	 
+USER	create and delete article	END	1768793257727
+USER	create and delete article	START	1768793257746
+USER	create and delete article	START	1768793257912
+REQUEST		Create Article	1768793257763	1768793257919	OK	 
+USER	create and delete article	END	1768793257920
+USER	create and delete article	START	1768793258078
+REQUEST		Create Article	1768793257932	1768793258079	OK	 
+USER	create and delete article	END	1768793258080
+REQUEST		Create Article	1768793258096	1768793258219	OK	 
+USER	create and delete article	END	1768793258219
+USER	create and delete article	START	1768793258245
+REQUEST		Create Article	1768793258263	1768793258357	KO	conduitApp/performance/createArticle.feature:18 status 201
+USER	create and delete article	END	1768793258357
+USER	create and delete article	START	1768793258412
+REQUEST		Create Article	1768793258429	1768793258567	OK	 
+USER	create and delete article	END	1768793258569
+USER	create and delete article	START	1768793258579
+REQUEST		Create Article	1768793258597	1768793258740	OK	 
+USER	create and delete article	END	1768793258740
+USER	create and delete article	START	1768793258746
+REQUEST		Create Article	1768793258759	1768793258882	OK	 
+USER	create and delete article	END	1768793258881
+USER	create and delete article	START	1768793258911
+REQUEST		Create Article	1768793258927	1768793259050	OK	 
+USER	create and delete article	END	1768793259051
+USER	create and delete article	START	1768793259079
+REQUEST		Create Article	1768793259098	1768793259228	OK	 
+USER	create and delete article	END	1768793259228
+USER	create and delete article	START	1768793259248
+USER	create and delete article	START	1768793259388
+REQUEST		Create Article	1768793259274	1768793259402	OK	 
+USER	create and delete article	END	1768793259402
+USER	create and delete article	START	1768793259531
+REQUEST		Create Article	1768793259407	1768793259533	OK	 
+USER	create and delete article	END	1768793259534
+USER	create and delete article	START	1768793259674
+REQUEST		Create Article	1768793259545	1768793259682	OK	 
+USER	create and delete article	END	1768793259683
+USER	create and delete article	START	1768793259818
+REQUEST		Create Article	1768793259696	1768793259841	OK	 
+USER	create and delete article	END	1768793259840
+USER	create and delete article	START	1768793259961
+REQUEST		Create Article	1768793259835	1768793259976	OK	 
+USER	create and delete article	END	1768793259976
+USER	create and delete article	START	1768793260104
+REQUEST		Create Article	1768793259979	1768793260115	OK	 
+USER	create and delete article	END	1768793260115
+USER	create and delete article	START	1768793260247
+REQUEST		Create Article	1768793260120	1768793260262	OK	 
+USER	create and delete article	END	1768793260262
+USER	create and delete article	START	1768793260371
+REQUEST		Create Article	1768793260258	1768793260386	OK	 
+USER	create and delete article	END	1768793260386
+USER	create and delete article	START	1768793260497
+REQUEST		Create Article	1768793260388	1768793260537	KO	conduitApp/performance/createArticle.feature:18 status 201
+USER	create and delete article	END	1768793260537
+USER	create and delete article	START	1768793260622
+REQUEST		Create Article	1768793260520	1768793260660	OK	 
+USER	create and delete article	END	1768793260660
+USER	create and delete article	START	1768793260747
+REQUEST		Create Article	1768793260639	1768793260773	OK	 
+USER	create and delete article	END	1768793260773
+USER	create and delete article	START	1768793260871
+REQUEST		Create Article	1768793260765	1768793260945	OK	 
+USER	create and delete article	END	1768793260945
+USER	create and delete article	START	1768793260996
+REQUEST		Create Article	1768793260888	1768793261058	OK	 
+USER	create and delete article	END	1768793261059
+USER	create and delete article	START	1768793261123
+REQUEST		Create Article	1768793261017	1768793261158	OK	 
+USER	create and delete article	END	1768793261158
+USER	create and delete article	START	1768793261257
+REQUEST		Create Article	1768793261145	1768793261263	OK	 
+USER	create and delete article	END	1768793261264
+USER	create and delete article	START	1768793261371
+REQUEST		Create Article	1768793261274	1768793261418	OK	 
+USER	create and delete article	END	1768793261418
+USER	create and delete article	START	1768793261497
+REQUEST		Create Article	1768793261383	1768793261553	OK	 
+USER	create and delete article	END	1768793261553
+USER	create and delete article	START	1768793261621
+REQUEST		Create Article	1768793261513	1768793261664	OK	 
+USER	create and delete article	END	1768793261664
+USER	create and delete article	START	1768793261748
+REQUEST		Create Article	1768793261639	1768793261834	OK	 
+USER	create and delete article	END	1768793261834
+USER	create and delete article	START	1768793261871
+REQUEST		Create Article	1768793261764	1768793261893	OK	 
+USER	create and delete article	END	1768793261893
+USER	create and delete article	START	1768793261996
+REQUEST		Create Article	1768793261883	1768793262050	OK	 
+USER	create and delete article	END	1768793262050
+USER	create and delete article	START	1768793262121
+REQUEST		Create Article	1768793262014	1768793262144	OK	 
+USER	create and delete article	END	1768793262144
+USER	create and delete article	START	1768793262246
+REQUEST		Create Article	1768793262141	1768793262288	OK	 
+USER	create and delete article	END	1768793262288
+USER	create and delete article	START	1768793262370
+REQUEST		Create Article	1768793262258	1768793262400	OK	 
+USER	create and delete article	END	1768793262401
+USER	create and delete article	START	1768793262496
+REQUEST		Create Article	1768793262391	1768793262536	OK	 
+USER	create and delete article	END	1768793262538
+USER	create and delete article	START	1768793262621
+REQUEST		Create Article	1768793262518	1768793262623	KO	conduitApp/performance/createArticle.feature:18 status 201
+USER	create and delete article	END	1768793262626
+USER	create and delete article	START	1768793262746
+REQUEST		Create Article	1768793262641	1768793262780	OK	 
+USER	create and delete article	END	1768793262779
+USER	create and delete article	START	1768793262871
+REQUEST		Create Article	1768793262764	1768793262900	OK	 
+USER	create and delete article	END	1768793262899
+USER	create and delete article	START	1768793262997
+REQUEST		Create Article	1768793262888	1768793263009	OK	 
+USER	create and delete article	END	1768793263009
+USER	create and delete article	START	1768793263120
+REQUEST		Create Article	1768793263014	1768793263148	OK	 
+USER	create and delete article	END	1768793263148
+USER	create and delete article	START	1768793263246
+REQUEST		Create Article	1768793263134	1768793263252	OK	 
+USER	create and delete article	END	1768793263252
+USER	create and delete article	START	1768793263371
+REQUEST		Create Article	1768793263263	1768793263377	OK	 
+USER	create and delete article	END	1768793263377
+USER	create and delete article	START	1768793263497
+REQUEST		Create Article	1768793263386	1768793263529	OK	 
+USER	create and delete article	END	1768793263530
+USER	create and delete article	START	1768793263622
+REQUEST		Create Article	1768793263522	1768793263659	OK	 
+USER	create and delete article	END	1768793263659
+USER	create and delete article	START	1768793263747
+REQUEST		Create Article	1768793263644	1768793263778	OK	 
+USER	create and delete article	END	1768793263777
+USER	create and delete article	START	1768793263871
+REQUEST		Create Article	1768793263760	1768793263890	OK	 
+USER	create and delete article	END	1768793263889
+USER	create and delete article	START	1768793263997
+REQUEST		Create Article	1768793263889	1768793264104	OK	 
+USER	create and delete article	END	1768793264105
+USER	create and delete article	START	1768793264122
+REQUEST		Create Article	1768793264015	1768793264143	OK	 
+USER	create and delete article	END	1768793264143
+USER	create and delete article	START	1768793264248
+REQUEST		Create Article	1768793264139	1768793264260	OK	 
+USER	create and delete article	END	1768793264260
+USER	create and delete article	START	1768793264357
+REQUEST		Create Article	1768793264269	1768793264407	OK	 
+USER	create and delete article	END	1768793264407
+USER	create and delete article	START	1768793264468
+REQUEST		Create Article	1768793264374	1768793264526	OK	 
+USER	create and delete article	END	1768793264528
+USER	create and delete article	START	1768793264579
+REQUEST		Create Article	1768793264485	1768793264615	OK	 
+USER	create and delete article	END	1768793264615
+USER	create and delete article	START	1768793264690
+REQUEST		Create Article	1768793264598	1768793264730	OK	 
+USER	create and delete article	END	1768793264730
+USER	create and delete article	START	1768793264801
+REQUEST		Create Article	1768793264703	1768793264862	OK	 
+USER	create and delete article	END	1768793264863
+USER	create and delete article	START	1768793264912
+REQUEST		Create Article	1768793264817	1768793264977	OK	 
+USER	create and delete article	END	1768793264977
+USER	create and delete article	START	1768793265023
+REQUEST		Create Article	1768793264933	1768793265048	KO	conduitApp/performance/createArticle.feature:18 status 201
+USER	create and delete article	END	1768793265048
+USER	create and delete article	START	1768793265134
+REQUEST		Create Article	1768793265040	1768793265166	OK	 
+USER	create and delete article	END	1768793265165
+USER	create and delete article	START	1768793265246
+REQUEST		Create Article	1768793265148	1768793265284	OK	 
+USER	create and delete article	END	1768793265284
+USER	create and delete article	START	1768793265346
+REQUEST		Create Article	1768793265264	1768793265428	OK	 
+USER	create and delete article	END	1768793265429
+USER	create and delete article	START	1768793265446
+REQUEST		Create Article	1768793265363	1768793265490	OK	 
+USER	create and delete article	END	1768793265490
+USER	create and delete article	START	1768793265546
+REQUEST		Create Article	1768793265464	1768793265595	OK	 
+USER	create and delete article	END	1768793265595
+USER	create and delete article	START	1768793265646
+REQUEST		Create Article	1768793265564	1768793265700	OK	 
+USER	create and delete article	END	1768793265699
+USER	create and delete article	START	1768793265746
+REQUEST		Create Article	1768793265660	1768793265799	OK	 
+USER	create and delete article	END	1768793265799
+USER	create and delete article	START	1768793265846
+REQUEST		Create Article	1768793265763	1768793265888	OK	 
+USER	create and delete article	END	1768793265887
+USER	create and delete article	START	1768793265946
+REQUEST		Create Article	1768793265863	1768793265986	OK	 
+USER	create and delete article	END	1768793265985
+USER	create and delete article	START	1768793266046
+REQUEST		Create Article	1768793265963	1768793266118	OK	 
+USER	create and delete article	END	1768793266119
+USER	create and delete article	START	1768793266146
+REQUEST		Create Article	1768793266056	1768793266192	OK	 
+USER	create and delete article	END	1768793266195
+USER	create and delete article	START	1768793266246
+REQUEST		Create Article	1768793266168	1768793266300	OK	 
+USER	create and delete article	END	1768793266300
+USER	create and delete article	START	1768793266345
+REQUEST		Create Article	1768793266264	1768793266400	OK	 
+USER	create and delete article	END	1768793266400
+USER	create and delete article	START	1768793266445
+REQUEST		Create Article	1768793266357	1768793266487	OK	 
+USER	create and delete article	END	1768793266487
+USER	create and delete article	START	1768793266546
+REQUEST		Create Article	1768793266463	1768793266594	OK	 
+USER	create and delete article	END	1768793266594
+USER	create and delete article	START	1768793266645
+REQUEST		Create Article	1768793266563	1768793266671	KO	conduitApp/performance/createArticle.feature:18 status 201
+USER	create and delete article	END	1768793266670
+USER	create and delete article	START	1768793266745
+REQUEST		Create Article	1768793266658	1768793266791	OK	 
+USER	create and delete article	END	1768793266791
+USER	create and delete article	START	1768793266846
+REQUEST		Create Article	1768793266757	1768793266890	OK	 
+USER	create and delete article	END	1768793266889
+USER	create and delete article	START	1768793266945
+REQUEST		Create Article	1768793266857	1768793266998	OK	 
+USER	create and delete article	END	1768793266999
+USER	create and delete article	START	1768793267045
+REQUEST		Create Article	1768793266963	1768793267100	OK	 
+USER	create and delete article	END	1768793267100
+USER	create and delete article	START	1768793267146
+REQUEST		Create Article	1768793267061	1768793267214	OK	 
+USER	create and delete article	END	1768793267214
+REQUEST		Create Article	1768793267158	1768793267255	KO	conduitApp/performance/createArticle.feature:18 status 201
+USER	create and delete article	END	1768793267255
+USER	create and delete article	START	1768793272246
+REQUEST		Create Article	1768793272260	1768793272393	OK	 
+USER	create and delete article	END	1768793272392
+USER	create and delete article	START	1768793273245
+REQUEST		Create Article	1768793273264	1768793273400	OK	 
+USER	create and delete article	END	1768793273400
+USER	create and delete article	START	1768793274245
+REQUEST		Create Article	1768793274260	1768793274399	OK	 
+USER	create and delete article	END	1768793274400
+USER	create and delete article	START	1768793275247
+REQUEST		Create Article	1768793275260	1768793275391	OK	 
+USER	create and delete article	END	1768793275394
+USER	create and delete article	START	1768793276246
+REQUEST		Create Article	1768793276264	1768793276387	OK	 
+USER	create and delete article	END	1768793276389
